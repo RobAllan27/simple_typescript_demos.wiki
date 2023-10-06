@@ -7,9 +7,10 @@ Really a set of notes and demo code on the use of typescript. Typescript being a
 This is based on the following page - acknowledgment.
 https://www.typescripttutorial.net/
 
+# Basic Topics
 It covers 
 
-#Basic Types
+## Basic Types
 Type Annotation – learn how to use type annotation to define the static type for variables, function parameters, and return values.
 Number
 String
@@ -25,7 +26,7 @@ Union Types
 Type Aliases 
 String Literal Types
 
-#Control flow
+## Control flow
 if…else
 switch..case
 for
@@ -34,7 +35,7 @@ do…while
 break
 continue
 
-#Functions
+## Functions
 Functions
 Function types
 Optional Parameters 
@@ -51,25 +52,25 @@ Inheritance
 Static methods & properties
 Abstract Classes
 
-#Interfaces
+## Interfaces
 Interfaces
 Extending 
 Interfaces vs. Abstract Classes
 
-#Advanced Types
+## Advanced Types
 Intersection Types
 Type Guards
 Type Casting
 Type Assertions – guide you on how to use a type assertion to tell the compiler to treat a value as a specified type.
 
-#Generics
+## Generics
 Introduction to TypeScript Generics
 Generic constraints
 Generic Classes
 Generic Interfaces
 
-# Modules
+## Modules
 TypeScript Modules – modules in TypeScript and how to use them in other modules - import export etc.
 
-# TypeScript in Node.js
+## TypeScript in Node.js
 Node.js TypeScript – how to set up a development environment for using TypeScript in the Node.js project - src versus build etc. This requires the root and build folders to be defined in the config script.
