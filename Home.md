@@ -7,10 +7,10 @@ Really a set of notes and demo code on the use of typescript. Typescript being a
 This is based on the following page - acknowledgment.
 https://www.typescripttutorial.net/
 
-# Basic Topics
-It covers 
+# Topics
 
-## Basic Types
+
+## Basic Types in Typescript
 Type Annotation – learn how to use type annotation to define the static type for variables, function parameters, and return values.
 Number
 String
