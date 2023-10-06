@@ -10,29 +10,29 @@ https://www.typescripttutorial.net/
 # Topics
 
 ## Basic Types in Typescript
-Type Annotation – learn how to use type annotation to define the static type for variables, function parameters, and return values.
-Number
-String
-Boolean.
-Object Type
-Array
-Tuple
-Enum
-Any Type
-Void type
-Never Type
-Union Types
-Type Aliases 
-String Literal Types
+* Type Annotation – learn how to use type annotation to define the static type for variables, function parameters, and return values.
+* Number
+* String
+* Boolean.
+* Object Type
+* Array
+* Tuple
+* Enum
+* Any Type
+* Void type
+* Never Type
+* Union Types
+* Type Aliases 
+* String Literal Types
 
 ## Control flow
-if…else
-switch..case
-for
-while
-do…while
-break
-continue
+* if…else
+* switch..case
+* for
+* while
+* do…while
+* break
+* continue
 
 ## Functions
 Functions
@@ -43,30 +43,30 @@ Rest Parameters - varargs like function
 Function overloadings
 
 #OO and Classes
-Classes 
-Access Modifiers
-The readonly Modifier
-Getters & Setters
-Inheritance
-Static methods & properties
-Abstract Classes
+* Classes 
+* Access Modifiers
+* The readonly Modifier
+* Getters & Setters
+* Inheritance
+* Static methods & properties
+* Abstract Classes
 
 ## Interfaces
-Interfaces
-Extending 
-Interfaces vs. Abstract Classes
+* Interfaces
+* Extending 
+* Interfaces vs. Abstract Classes
 
 ## Advanced Types
-Intersection Types
-Type Guards
-Type Casting
-Type Assertions – guide you on how to use a type assertion to tell the compiler to treat a value as a specified type.
+* Intersection Types
+* Type Guards
+* Type Casting
+* Type Assertions – guide you on how to use a type assertion to tell the compiler to treat a value as a specified type.
 
 ## Generics
-Introduction to TypeScript Generics
-Generic constraints
-Generic Classes
-Generic Interfaces
+* Introduction to TypeScript Generics
+* Generic constraints
+* Generic Classes
+* Generic Interfaces
 
 ## Modules
 TypeScript Modules – modules in TypeScript and how to use them in other modules - import export etc.
