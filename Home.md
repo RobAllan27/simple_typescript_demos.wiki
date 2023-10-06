@@ -9,7 +9,6 @@ https://www.typescripttutorial.net/
 
 # Topics
 
-
 ## Basic Types in Typescript
 Type Annotation – learn how to use type annotation to define the static type for variables, function parameters, and return values.
 Number
